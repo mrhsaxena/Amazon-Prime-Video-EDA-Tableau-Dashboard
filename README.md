@@ -1,8 +1,6 @@
 # Amazon-Prime-Video-EDA-Tableau-Dashboard
 Exploratory Data Analysis and Interactive Tableau Dashboard for Amazon Prime Video Content, Ratings and Popularity.
 
-# Amazon Prime Video EDA & Tableau Dashboard
-
 ## Project Overview
 This project focuses on Exploratory Data Analysis (EDA)
 and interactive Tableau dashboards for Amazon Prime Video
